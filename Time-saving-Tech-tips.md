@@ -14,4 +14,4 @@ Technology has advanced, and there are many possibilities giving us an opportuni
 
 ### 4. Use your search engine more often
 
-It is a fact that things can be solved in a much better we quickly If you’re using your search engine to get the task done. Allow your search engine to work for you and the results you’ll find in this case will be beneficial for you. It is important to understand that many possibilities can be created simply by looking at the options you get with the help of the search made on search engines. So, make the most of it and be sure that you’re using it for your own productive reasons.
+It is a fact that things can be solved in a much better we quickly If you’re using your [search engine](https://www.google.com/) to get the task done. Allow your search engine to work for you and the results you’ll find in this case will be beneficial for you. It is important to understand that many possibilities can be created simply by looking at the options you get with the help of the search made on search engines. So, make the most of it and be sure that you’re using it for your own productive reasons.
